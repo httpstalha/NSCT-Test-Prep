@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nsct-test-prep"
+version = "1.0.0"
+description = "Adaptive NSCT mock-test platform with IRT ability estimation, real-time session state, proctoring signals and weak-topic analytics"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+nsct-prep = "nsct_prep.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
